@@ -1,0 +1,10 @@
+C:\LT_WIN\btvn\btvn\obj\Debug\btvn.csproj.AssemblyReference.cache
+C:\LT_WIN\btvn\btvn\obj\Debug\btvn.Form1.resources
+C:\LT_WIN\btvn\btvn\obj\Debug\btvn.Properties.Resources.resources
+C:\LT_WIN\btvn\btvn\obj\Debug\btvn.csproj.GenerateResource.cache
+C:\LT_WIN\btvn\btvn\obj\Debug\btvn.csproj.CoreCompileInputs.cache
+C:\LT_WIN\btvn\btvn\bin\Debug\btvn.exe.config
+C:\LT_WIN\btvn\btvn\bin\Debug\btvn.exe
+C:\LT_WIN\btvn\btvn\bin\Debug\btvn.pdb
+C:\LT_WIN\btvn\btvn\obj\Debug\btvn.exe
+C:\LT_WIN\btvn\btvn\obj\Debug\btvn.pdb
